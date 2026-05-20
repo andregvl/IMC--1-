@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'roboto', sans-serif;
+    font-size: 15px;
+    background-color: rgb(34, 34, 34);
+    color: #f9f9f9;
+}
+header {
+    text-align: center;
+    margin: 25px;
+    padding: 25px;
+    background: linear-gradient(.25turn, red, 10%, blue)
+}
+header h1 {
+    margin: 10px;
+}
+header p {
+    font-size: 15px;
+    font-weight: bold;
+}
+main {
+    text-align: center;
+    margin: 15px;
+    padding: 15px;
+    border-spacing: auto;
+}
+main [input] {
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px;
+    padding: 15px;
+}
+main label {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px;
+    padding: 5px;
+}
+main p {
+    margin: 10px;
+}
+main button {
+    margin: 15px;
+    color: black;
+    font-weight: bold;
+    font-size: 17px;
+}
+main h3 {
+    text-align: justify;
+    padding: 15PX;
+}
+main ul li {
+    text-align: center;
+    text-decoration: none;
+    text-align: justify;
+}

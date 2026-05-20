@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <script src="calculadoraImc.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+    <h1>CALCULADORA DE IMC</h1>
+    <p>Desenvolvida por André Vieira</p>
+    </header>
+    <main>
+    <label for="peso">Peso(kg):</label>
+    <input type="number" id="peso">
+
+    <label for="altura">Altura(m):</label>
+    <input type="number" id="altura">
+
+    <p id="resultado"></p>
+    <button onclick="calcularImc()">Calcular</button>
+
+    <h3>TABELA DE IMC</h3>
+    <ul>
+        <li>Menor que 18,5 - Abaixo do peso normal</li>
+        <li>18,5 - 24,9 - Peso normal</li>
+        <li>25,0 - 29,9 - Excesso de peso</li>
+        <li>30,0  - 34,9 - Obesidade classe 1</li>
+        <li>35,0 - 39,9 - Obesidade classe 2</li>
+        <li>Maior ou igual a 40,0 - Obesidade classe 3</li>
+    </ul>
+    </main>
+</body>
+</html>
